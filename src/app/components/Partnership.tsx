@@ -49,8 +49,8 @@ export default function Partnership({
   scoreColor = "#FFE401",
   bottomGradient = "linear-gradient(0deg, rgba(255, 228, 1, 0.52) 0%, rgba(255, 228, 1, 0) 100%)",
   bottomGradientHeight = "h-1/3",
-  lightBgPattern = "/backgrounds/light.jpg",
-  darkBgPattern = "/backgrounds/dark.jpg",
+  lightBgPattern = "/backgrounds/light.png",
+  darkBgPattern = "/backgrounds/dark.png",
   usePattern = "dark",
 }: PartnershipCardProps) {
   const patternUrl = usePattern === "light" ? lightBgPattern : darkBgPattern;
@@ -100,7 +100,7 @@ export default function Partnership({
           </div>
 
           {/* Subtitle */}
-          <div className="text-center mt-5">
+          <div className="text-center mt-2">
             <p
               className="text-lg md:text-xl lg:text-2xl font-medium"
               style={{ color: subtitleColor }}
