@@ -74,11 +74,11 @@ export default function TeamsVS({
     >
       {/* Background Pattern */}
       <div
-        className="absolute inset-0 opacity-10"
+        className="absolute inset-0 opacity-25"
         style={{
           backgroundImage: `url(${lightBgPattern})`,
           backgroundRepeat: "repeat",
-          backgroundSize: "200px 100px",
+          backgroundSize: "800px 500px",
         }}
       />
 
