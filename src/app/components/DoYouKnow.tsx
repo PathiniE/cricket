@@ -53,26 +53,26 @@ export default function DoYouKnow({
           }}
         />
         <div
-          className="absolute inset-0 flex items-start justify-start"
+          className="absolute inset-0 flex items-start justify-start mt-20"
           style={{ zIndex: 1 }}
         >
           <Image
             src={Image2}
             alt="player"
             fill
-            className="object-none object-left-bottom"
+            className="object-contain object-left-bottom"
             priority
           />
         </div>
         <div
-          className="absolute inset-0 flex items-end justify-end"
+          className="absolute inset-0 flex items-end justify-end mt-28"
           style={{ zIndex: 1 }}
         >
           <Image
             src={Image1}
             alt="player"
             fill
-            className="object-none object-right-bottom"
+            className="object-contain object-right-bottom"
             priority
           />
         </div>
