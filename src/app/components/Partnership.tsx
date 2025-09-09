@@ -112,7 +112,7 @@ export default function Partnership({
 
         {/* Main Content  */}
         <div className="flex-1 flex items-center justify-center">
-          <div className="w-full max-w-7xl grid grid-cols-3 gap-4 items-center">
+          <div className="w-full max-w-7xl grid grid-cols-3 2xl:gap-30 items-center">
             {/* Left - Player 1 */}
             <div className="flex flex-col items-center text-center">
               <div className="relative w-32 h-48 md:w-48 md:h-72 lg:w-56 lg:h-80 xl:w-[800px] xl:h-[500px]">
@@ -145,7 +145,7 @@ export default function Partnership({
             <div className="flex flex-col items-center text-center space-y-4 md:space-y-6">
               {/* Partnership Score */}
               <div
-                className="text-6xl md:text-8xl lg:text-9xl xl:text-[12rem] 2xl:text-[20rem] font-bold leading-none"
+                className="text-6xl md:text-8xl lg:text-9xl xl:text-[12rem] 2xl:text-[16rem] font-bold leading-none"
                 style={{ color: scoreColor }}
               >
                 {partnershipScore}
