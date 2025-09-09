@@ -45,7 +45,7 @@ export default function DoYouKnow({
       >
         {/* Background Pattern */}
         <div
-          className="absolute inset-0 opacity-10"
+          className="absolute inset-0 opacity-25"
           style={{
             backgroundImage: `url(${darkBgPattern})`,
             backgroundRepeat: "repeat",
