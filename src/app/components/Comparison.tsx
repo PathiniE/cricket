@@ -85,7 +85,7 @@ export default function Comparison({
             <h2 className="text-white text-6xl md:text-8xl lg:text-9xl xl:text-[14rem] 2xl:text-[20rem] font-bold mb-4 md:mb-8 z-50">
               {team1.abbreviation}
             </h2>
-            <div className="text-5xl md:text-7xl lg:text-8xl  xl:text-[10rem] 2xl:text-[20rem] font-bold z-50" style={{ color: textcolour }}>
+            <div className="text-5xl md:text-7xl lg:text-8xl  xl:text-[10rem] 2xl:text-[16rem] font-bold z-50" style={{ color: textcolour }}>
               {team1.score}
             </div>
           </div>
@@ -95,7 +95,7 @@ export default function Comparison({
             <h2 className="text-white text-6xl md:text-8xl lg:text-9xl xl:text-[14rem] 2xl:text-[20rem] font-bold mb-4 md:mb-8 z-50">
               {team2.abbreviation}
             </h2>
-            <div className="text-5xl md:text-7xl lg:text-8xl  xl:text-[10rem] 2xl:text-[20rem] font-bold z-50" style={{ color: textcolour }}>
+            <div className="text-5xl md:text-7xl lg:text-8xl  xl:text-[10rem] 2xl:text-[16rem] font-bold z-50" style={{ color: textcolour }}>
               {team2.score}
             </div>
           </div>

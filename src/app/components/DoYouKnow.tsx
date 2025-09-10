@@ -84,13 +84,13 @@ export default function DoYouKnow({
           }}
         />
 
-        {/* Header - positioned at top */}
+        {/* Header  */}
         <div className="flex items-center justify-center mb-12 md:mb-16">
           <div className="flex-1">
             <div className="h-1 bg-white"></div>
           </div>
           <h1
-            className="text-white text-3xl md:text-4xl lg:text-5xl font-bold mx-8 text-center"
+            className="text-white text-3xl md:text-4xl lg:text-5xl font-bold mx-8 text-center z-50"
             style={{ color: titleColor }}
           >
             {title}
@@ -100,9 +100,9 @@ export default function DoYouKnow({
           </div>
         </div>
 
-        {/* Main Content - centered in remaining space */}
+        {/* Main Content  */}
         <div className="flex-1 flex items-center justify-center min-h-[60vh]">
-          <div className="px-4 md:px-8 text-center">
+          <div className="px-4 md:px-8 text-center z-50">
             <p className="text-2xl md:text-3xl lg:text-6xl  font-bold leading-tight text-balance whitespace-pre-line">
               {content}
             </p>

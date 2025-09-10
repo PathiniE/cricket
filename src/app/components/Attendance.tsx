@@ -53,7 +53,7 @@ export default function Attendance({
     >
       {/* Background Pattern */}
       <div
-        className="absolute inset-0 opacity-10"
+        className="absolute inset-0 opacity-25"
         style={{
           backgroundImage: `url(${darkBgPattern})`,
           backgroundRepeat: "repeat",
@@ -91,7 +91,7 @@ export default function Attendance({
             <div className="h-1 bg-white"></div>
           </div>
           <h1
-            className="text-white text-3xl md:text-4xl lg:text-7xl 2xl:text-9xl font-bold mx-8 text-center"
+            className="text-white text-3xl md:text-4xl lg:text-7xl 2xl:text-9xl font-bold mx-8 text-center z-50"
             style={{ color: titleColor }}
           >
             {title}
@@ -104,7 +104,7 @@ export default function Attendance({
       {/* Main Content  */}
       <div className="flex-1 flex flex-col items-center justify-center space-y-8 md:space-y-12">
         {/* Attendance Number */}
-        <div className="flex items-center justify-center mt-14 2xl:mt-52 z-50">
+        <div className="flex items-center justify-center mt-14 2xl:mt-28 z-50">
           <h2
             className="text-8xl md:text-9xl lg:text-[12rem] xl:text-[14rem] 2xl:text-[20rem] font-bold leading-none"
             style={{

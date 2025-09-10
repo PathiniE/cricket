@@ -58,7 +58,7 @@ export default function FourComponent({
 
      
       <div
-        className="absolute inset-0 flex items-center justify-center select-none pointer-events-none 2xl:scale-150"
+        className="absolute inset-0 flex items-center justify-center select-none pointer-events-none 2xl:scale-100"
         style={{ zIndex: 1 }}
       >
         <Image
