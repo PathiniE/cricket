@@ -57,7 +57,7 @@ const PlayerStatus: React.FC<PlayerStatusProps> = ({
         }}
       />
 
-      {/* Left Side - Player Details (50%) */}
+      {/* Left Side - Player Details  */}
       <div className="w-1/2 flex flex-col mt-10 px-8 md:px-12 lg:px-16 relative z-10">
         {/* Player Name */}
         <h1
@@ -90,7 +90,7 @@ const PlayerStatus: React.FC<PlayerStatusProps> = ({
         </p>
       </div>
 
-      {/* Right Side - Player Image (50%) */}
+      {/* Right Side - Player Image */}
       <div className="w-1/2 absolute right-0 bottom-0 top-0 2xl:h-[1300px] xl:h-[900px]">
         <Image
           src={playerImage}

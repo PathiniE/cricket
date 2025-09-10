@@ -10,7 +10,6 @@ interface FourComponentProps {
   darkBgPattern?: string;
   leftGradient?: string;
   rightGradient?: string;
-  gradientHeight?: string;
   fourImage?: string;
 }
 
